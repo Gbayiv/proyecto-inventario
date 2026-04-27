@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario Bluestack | Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">BLUESTACK INSUMOS</div>
+        <button class="btn-export" onclick="exportarCSV()">📥 Descargar Excel (.csv)</button>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1 style="color: white;">Gestión de Inventario</h1>
+        </header>
+
+        <section class="glass-card">
+            <h3>Registrar Movimiento</h3>
+            <div class="form-grid">
+                <input type="text" id="nombreProd" placeholder="Nombre del Insumo">
+                <input type="text" id="loteProd" placeholder="Número de Lote">
+                <select id="clasiProd">
+                    <option value="Estándar">Estándar</option>
+                    <option value="Crítico">Crítico</option>
+                    <option value="Insumo">Insumo</option>
+                </select>
+                <button class="btn-add" onclick="guardarProducto()">REGISTRAR</button>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Insumo</th>
+                        <th>Lote</th>
+                        <th>Estado</th>
+                        <th>Fecha/Hora</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaProductos">
+                    </tbody>
+            </table>
+        </section>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
